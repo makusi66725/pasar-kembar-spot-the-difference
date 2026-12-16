@@ -1,3 +1,13 @@
+// Pasar Kembar — Spot the Difference: entrypoint.
+//
+// The game itself lives in game/ (three procedural canvas scenes: Pasar Malam,
+// Pelabuhan Pagi, Taman Senja; twin panels, click either picture to ring a
+// difference on both). This program is only the hand-in: it stages game/ and
+// screenshots/ into the output directory and writes dossier.json with the
+// vendored builder, exactly as the kit starter below does. Keeping the staging
+// byte-for-byte deterministic matters: the scorer runs it twice and compares.
+//   MAKEFUN_OUTPUT_DIR   where the staged entry goes (default /output)
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
